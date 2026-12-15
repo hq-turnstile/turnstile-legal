@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Turnstile — Legal</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <style>
     /* Night and volt, copied from the app's theme (src/utils/constants.ts and
        src/theme/colors.ts) so these pages look like the same product. Keep the
@@ -72,6 +74,9 @@
       justify-content: center;
       font-size: 34px;
     }
+    /* The mark is drawn in onPrimary, so it reads on the volt tile in both
+       modes. Served at 3x for high-density screens. */
+    .logo img { display: block; width: 46px; height: 46px; }
     .header h1 { margin: 0; font-size: 32px; font-weight: 800; letter-spacing: 0.02em; }
     .header p { margin: 10px 0 0; font-size: 15px; opacity: 0.92; }
     main {
@@ -125,7 +130,7 @@
 </head>
 <body>
   <header class="header">
-    <div class="logo">🔥</div>
+    <div class="logo"><img src="assets/turnstile-mark.png" width="46" height="46" alt="Turnstile logo" /></div>
     <h1>Turnstile</h1>
     <p>Legal &amp; Privacy</p>
   </header>
