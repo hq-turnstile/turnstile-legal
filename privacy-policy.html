@@ -4,37 +4,58 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Turnstile — Privacy Policy</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <style>
+    /* Night and volt, copied from the app's theme (src/utils/constants.ts and
+       src/theme/colors.ts) so these pages look like the same product. Keep the
+       block identical across all four pages.
+       Volt (--primary) is too light to be text on a light background or to sit
+       under white text, so it is only ever a fill, with --on-primary on top.
+       Where the brand colour stands on its own (links) it is --primary-text:
+       night in light mode, volt in dark mode. The header is a night band in
+       both modes, so volt and light text read on it either way. */
     :root {
-      --primary: #FF6B35;
-      --secondary: #F7931E;
-      --bg: #F8FAFC;
-      --card: #ffffff;
-      --text: #1f2937;
-      --muted: #6b7280;
-      --border: #e5e7eb;
+      color-scheme: light;
+      --primary: #D4FF3A;
+      --on-primary: #0B0B0C;
+      --primary-text: #111312;
+      --background: #F6F7F2;
+      --surface: #FFFFFF;
+      --text: #111312;
+      --text-secondary: #62665A;
+      --border: #E2E4DC;
+      --header-bg: #111312;
+      --header-text: #F2F4EA;
+      --header-accent: #D4FF3A;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #0f1115;
-        --card: #171a21;
-        --text: #e5e7eb;
-        --muted: #9ca3af;
-        --border: #2a2f3a;
+        color-scheme: dark;
+        --primary-text: #D4FF3A;
+        --background: #0B0B0C;
+        --surface: #161714;
+        --text: #F2F4EA;
+        --text-secondary: #A3A798;
+        --border: #262822;
+        /* Lifted to the card surface so the header still separates from the
+           near-black page. */
+        --header-bg: #161714;
       }
     }
     * { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
-      background: var(--bg);
+      background: var(--background);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       line-height: 1.65;
     }
     .header {
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      color: #fff;
+      background: var(--header-bg);
+      border-bottom: 1px solid var(--border);
+      color: var(--header-text);
       padding: 40px 24px 32px;
     }
     .header-inner { max-width: 760px; margin: 0 auto; }
@@ -43,18 +64,20 @@
       font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      opacity: 0.9;
+      color: var(--header-accent);
       margin: 0 0 8px;
     }
     .header h1 { margin: 0; font-size: 30px; font-weight: 800; }
-    .header .updated { margin: 10px 0 0; font-size: 14px; opacity: 0.92; }
+    /* Explicit colour: the page-wide p rule below would otherwise paint this
+       night-on-night in light mode. */
+    .header .updated { margin: 10px 0 0; font-size: 14px; opacity: 0.92; color: var(--header-text); }
     main {
       max-width: 760px;
       margin: -20px auto 0;
       padding: 0 24px 64px;
     }
     .card {
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 28px 28px 8px;
@@ -71,17 +94,17 @@
     p { margin: 0 0 14px; color: var(--text); }
     ul { margin: 0 0 16px; padding-left: 22px; }
     li { margin: 0 0 8px; }
-    a { color: var(--primary); word-break: break-word; }
-    .lead { color: var(--muted); }
+    a { color: var(--primary-text); word-break: break-word; }
+    .lead { color: var(--text-secondary); }
     .footer {
       max-width: 760px;
       margin: 0 auto;
       padding: 24px;
       text-align: center;
-      color: var(--muted);
+      color: var(--text-secondary);
       font-size: 13px;
     }
-    .footer a { color: var(--muted); }
+    .footer a { color: var(--text-secondary); }
   </style>
 </head>
 <body>
