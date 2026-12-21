@@ -127,7 +127,7 @@
       <h2>Information We Collect</h2>
       <p><strong>Information you provide to us:</strong></p>
       <ul>
-        <li>Account information: your email address, username, and display name. If you sign in with Google, we receive your name, email address, and (if available) your Google profile photo.</li>
+        <li>Account information: your email address, username, and display name. If you sign in with Google, we receive your name, email address, and (if available) your Google profile photo. If you sign in with Apple, we receive your name, if you choose to share it, and your email address, or a private relay address if you choose to hide it.</li>
         <li>Password: if you register with email and password, your password is handled and stored securely by our authentication provider (Google Firebase Authentication). We do not have access to your plain-text password.</li>
         <li>Profile photo: if you upload a custom avatar, the image you select is stored on our servers.</li>
         <li>Saved locations ("Arenas"): the gyms or other locations you choose to save, including their names and geographic coordinates.</li>
@@ -174,6 +174,7 @@
       <ul>
         <li>Google Firebase (Authentication, Cloud Firestore, Cloud Storage, and Cloud Functions) — our core backend, which stores your account data, workouts, photos, and social data.</li>
         <li>Google (Google Sign-In, Google Maps, and the Google Places API) — for authentication and location/map features.</li>
+        <li>Apple — for Sign in with Apple, and for maps and address lookup on iPhone and iPad.</li>
         <li>Expo — application infrastructure and delivery of push notifications.</li>
       </ul>
       <p><strong>For legal reasons.</strong> We may disclose your information when we believe in good faith that it is necessary to comply with a law, regulation, subpoena, or other legal process; to enforce our Terms &amp; Conditions; to protect the rights, property, or safety of our users, the public, or us; or to investigate fraud or security issues.</p>
@@ -183,11 +184,12 @@
       <p>The Application relies on third-party services that have their own privacy policies governing how they handle data:</p>
       <ul>
         <li>Google Firebase and Google services — <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a> and <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+        <li>Apple — <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
         <li>Expo — <a href="https://expo.dev/privacy">expo.dev/privacy</a></li>
       </ul>
 
       <h2>International Data Transfers</h2>
-      <p>Our service providers, including Google and Expo, may store and process your information on servers located in the United States and other countries. These countries may have data-protection laws that differ from those in your jurisdiction. Where required, our providers rely on appropriate safeguards for such transfers.</p>
+      <p>Our service providers, including Google, Apple, and Expo, may store and process your information on servers located in the United States and other countries. These countries may have data-protection laws that differ from those in your jurisdiction. Where required, our providers rely on appropriate safeguards for such transfers.</p>
 
       <h2>Data Retention and Deletion</h2>
       <p>We retain your personal information for as long as your account is active and for a reasonable period thereafter as needed to comply with our legal obligations or resolve disputes.</p>
